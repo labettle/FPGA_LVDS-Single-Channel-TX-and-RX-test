@@ -1,0 +1,77 @@
+standard
+***Report Model: design_top_wrapper Device: PH1P35MBG484***
+
+IO Statistics
+#IO                        15
+  #input                   10
+  #output                   5
+  #inout                    0
+
+Gate Statistics
+#Basic gates             1310
+  #and                     61
+  #nand                     0
+  #or                     138
+  #nor                      0
+  #xor                      8
+  #xnor                     0
+  #buf                      0
+  #not                     91
+  #bufif1                   0
+  #MX21                    24
+  #FADD                     0
+  #DFF                    988
+  #LATCH                    0
+#MACRO_ADD                 44
+#MACRO_EQ                 163
+#MACRO_MUX                 72
+#MACRO_OTHERS              27
+
+Report Hierarchy Area:
++--------------------------------------------------------------------------------------------------------+
+|Instance                                     |Module                            |gates  |seq    |macros |
++--------------------------------------------------------------------------------------------------------+
+|top                                          |design_top_wrapper                |322    |988    |234    |
+|  u_lvds_rx_wrapper                          |lvds_rx_wrapper                   |297    |903    |217    |
+|    u0_lvds_lane                             |lvds_lane                         |82     |247    |60     |
+|      u_error_dect                           |error_dect                        |1      |0      |1      |
+|      u_idelay_ctrl                          |idelay_ctrl                       |33     |125    |17     |
+|      u_lvds_rx_byte_align                   |lvds_rx_byte_align_1              |40     |64     |35     |
+|      u_lvds_rx_parrall_1_7                  |lvds_rx_parrall_1_7               |1      |29     |6      |
+|      u_p_n_data_comparison                  |p_n_data_comparison               |7      |29     |1      |
+|    u1_lvds_lane                             |lvds_lane                         |71     |203    |51     |
+|      u_error_dect                           |error_dect                        |1      |0      |1      |
+|      u_idelay_ctrl                          |idelay_ctrl                       |22     |81     |8      |
+|      u_lvds_rx_byte_align                   |lvds_rx_byte_align_1              |40     |64     |35     |
+|      u_lvds_rx_parrall_1_7                  |lvds_rx_parrall_1_7               |1      |29     |6      |
+|      u_p_n_data_comparison                  |p_n_data_comparison               |7      |29     |1      |
+|    u2_lvds_lane                             |lvds_lane                         |71     |203    |51     |
+|      u_error_dect                           |error_dect                        |1      |0      |1      |
+|      u_idelay_ctrl                          |idelay_ctrl                       |22     |81     |8      |
+|      u_lvds_rx_byte_align                   |lvds_rx_byte_align_1              |40     |64     |35     |
+|      u_lvds_rx_parrall_1_7                  |lvds_rx_parrall_1_7               |1      |29     |6      |
+|      u_p_n_data_comparison                  |p_n_data_comparison               |7      |29     |1      |
+|    u3_lvds_lane                             |lvds_lane                         |71     |203    |51     |
+|      u_error_dect                           |error_dect                        |1      |0      |1      |
+|      u_idelay_ctrl                          |idelay_ctrl                       |22     |81     |8      |
+|      u_lvds_rx_byte_align                   |lvds_rx_byte_align_1              |40     |64     |35     |
+|      u_lvds_rx_parrall_1_7                  |lvds_rx_parrall_1_7               |1      |29     |6      |
+|      u_p_n_data_comparison                  |p_n_data_comparison               |7      |29     |1      |
+|    u_rgb_error_dect                         |rgb_error_dect                    |1      |24     |2      |
+|  u_lvds_tx_wrapper                          |lvds_tx_wrapper                   |0      |17     |5      |
+|    u0_lvds_tx_parrall_7_1                   |lvds_tx_parrall_7_1               |0      |0      |1      |
+|    u1_lvds_tx_parrall_7_1                   |lvds_tx_parrall_7_1               |0      |0      |1      |
+|    u2_lvds_tx_parrall_7_1                   |lvds_tx_parrall_7_1               |0      |0      |1      |
+|    u3_lvds_tx_parrall_7_1                   |lvds_tx_parrall_7_1               |0      |0      |1      |
+|    u_lvds_tx_clk                            |lvds_tx_clk                       |0      |0      |1      |
+|    u_lcd_to_lvds                            |lcd_to_lvds                       |0      |17     |0      |
+|  u_rx_pll                                   |rx_pll                            |2      |9      |4      |
+|    u_rx_pll                                 |RX_PLL                            |0      |0      |1      |
+|      PH1P_PHY_PLL_WRAPPER_393d45aa68c4_Inst |PH1P_PHY_PLL_WRAPPER_393d45aa68c4 |0      |0      |0      |
+|  u_tx_pll                                   |tx_pll                            |2      |4      |4      |
+|    u_tpll                                   |TX_PLL                            |0      |0      |1      |
+|      PH1P_PHY_PLL_WRAPPER_d8cf02616d56_Inst |PH1P_PHY_PLL_WRAPPER_d8cf02616d56 |0      |0      |0      |
+|  u_user_data_process                        |user_data_process                 |11     |34     |4      |
+|  u_user_data_test                           |user_data_test                    |10     |21     |0      |
+|    u_prbs9_gen0                             |prbs9_gen                         |10     |18     |0      |
++--------------------------------------------------------------------------------------------------------+

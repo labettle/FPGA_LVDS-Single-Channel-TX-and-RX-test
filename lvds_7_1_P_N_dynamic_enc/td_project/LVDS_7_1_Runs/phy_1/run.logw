@@ -1,0 +1,20 @@
+============================================================
+   Tang Dynasty, V6.1.154205
+   Copyright (c) 2012-2025 Anlogic Inc.
+   Executable = D:/APP/Anlogic/bin/run.exe
+   Built at =   16:13:58 Jan 20 2025
+   Run by =     admin
+   Run Date =   Tue Aug 19 14:51:02 2025
+
+   Run on =     DESKT-CNBDGRPWD
+============================================================
+PHY-7019 CRITICAL-WARNING: Model pin I_lvds_rx_clk connect to a non-clock-capable pad p20, will suffer from clock performance degradation.
+RUN-6004 WARNING: There are 9 nets with only 1 pin.
+PHY-5016 WARNING: PLL refclk is not driving by a clock-capable IO.
+RUN-6004 WARNING: There are 9 nets with only 1 pin.
+RUN-6004 WARNING: There are 9 nets with only 1 pin.
+
+PHY-5019 CRITICAL-WARNING: Clock net I_lvds_rx_clk_dup_1 is not driven by clock-capable pad I_lvds_rx_clk_syn_2(P20), will suffer from clock performance degradation.
+
+PHY-5079 WARNING: Marked 1 clock net(s) utilize the local routing resources. Please check log message and the sinks of clock nets.
+PHY-5079 WARNING: Marked 1 clock net(s) utilize the local routing resources. Please check log message and the sinks of clock nets.
